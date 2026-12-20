@@ -1,6 +1,6 @@
-# Takaful Life Quest 3D
+# Selamat Naik! — Permainan Papan Takaful 3D
 
-Game papan 3D (Three.js). Satu fail `index.html`, tiada build step.
+Game papan takaful 3D (Three.js), 2–4 pemain. Satu fail `index.html`, tiada build step.
 
 ## Deploy ke GitHub Pages
 1. Upload `index.html` (dan `.nojekyll`) ke root repo.
@@ -8,5 +8,5 @@ Game papan 3D (Three.js). Satu fail `index.html`, tiada build step.
 3. Tunggu 1–2 minit, game ada di `https://<username>.github.io/<nama-repo>/`.
 
 ## Nota
-- Perlukan internet (Three.js dan font dimuat dari CDN).
+- Perlukan internet (Three.js dimuat dari CDN). Gambar sudah tertanam dalam fail.
 - Pilihan bahasa dan progress game disimpan dalam browser (localStorage).
